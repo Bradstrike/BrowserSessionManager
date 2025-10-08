@@ -1,0 +1,25 @@
+{
+  "name": "browser-session-manager",
+  "version": "1.0.0",
+  "description": "Export and Import Browser Sessions Between Computers",
+  "main": "main.js",
+  "scripts": {
+    "app:dir": "electron-builder --dir",
+    "app:dist": "electron-builder"
+  },
+  "keywords": ["browser", "session", "chrome", "firefox", "edge"],
+  "author": "Umut Can Mahanoglu",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  },
+  "build": {
+    "appId": "com.browsersessionmanager.app",
+    "productName": "Browser Session Manager",
+    "win": {
+      "target": ["portable"],
+      "icon": "icon.ico"
+    }
+  }
+}
